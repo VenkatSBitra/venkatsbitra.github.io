@@ -31,3 +31,6 @@ CV/*.fls
 CV/*.fdb_latexmk
 CV/*.synctex.gz
 CV/main.pdf
+
+# Local resume copies (not tracked)
+Resume/
