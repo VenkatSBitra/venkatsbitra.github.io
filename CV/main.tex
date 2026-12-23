@@ -154,10 +154,21 @@ M.Tech. (B.Tech. + M.Tech.) in Computer Science and Engineering}{GPA: 3.85 / 4.0
 
 \resumeSubHeadingListStart
 \resumeSubheading
+{Non Linear Control (NLC) Lab, Columbia University}{Sep 2026 -- Present}
+{PhD Researcher}{New York, NY}
+\resumeItemListStart
+\resumeItem{Applied \textbf{low-rank factorization} to the FrCN's frequency convolutions, cutting parameters by \textbf{35.9\% (17,787 to 11,397)} with no accuracy loss in-domain or on two unseen corpora.}
+\resumeItem{Showed that \textbf{training-noise range outweighs architecture by about two orders of magnitude}: lowering the training noise floor from +6.02 dB to $-$20 dB raised RPA50 at $-$20 dB SNR from 2.44\% to 22.41\%, at a cost of 0.35 points on clean audio.}
+\resumeItem{Found that the \textbf{TDNN-F semi-orthogonal constraint is redundant} with bottleneck normalization.}
+\resumeItem{Wrote an \textbf{83 kB C inference kernel} using only libc/libm, \textbf{bit-matched to PyTorch on 271,893 frames}; it is faster than OpenBLAS on all four tested CPUs, \textbf{3.8$\times$ faster than ONNX Runtime} and 13$\times$ faster than PyTorch.}
+\resumeItem{Developing \textbf{efficient speaker-diarization architectures} and using \textbf{pretrained ASR} (unpublished).}
+\resumeItemListEnd
+
+\resumeSubheading
 {Non Linear Control (NLC) Lab, Columbia University}{Jan 2026 -- Aug 2026}
 {Research Assistant}{New York, NY}
 \resumeItemListStart
-\resumeItem{Designed a \textbf{Frequency Convolution Network (FCN)} using dilated 1D convolutions along the log-frequency axis of a \textbf{Variable-Q Transform (VQT)} frontend, achieving a large harmonic receptive field with only \textbf{17.8K parameters} for real-time monophonic pitch and voicing estimation.}
+\resumeItem{Designed a \textbf{Frequency Convolution Network (FrCN)} using dilated 1D convolutions along the log-frequency axis of a \textbf{Variable-Q Transform (VQT)} frontend, achieving a large harmonic receptive field with only \textbf{17.8K parameters} for real-time monophonic pitch and voicing estimation.}
 \resumeItem{Developed \textbf{spectral-domain noise and frequency-scaling augmentation} strategies to induce noise invariance and pitch equivariance, evaluated on MDB-stem-synth, PTDB-TUG, and MIR-1K with CHiME-Home as a noise source.}
 \resumeItem{Achieved \textbf{98.8\% RPA50 on MDB-stem-synth, 93.1\% on PTDB-TUG, and 97.5\% on MIR-1K} in clean conditions while keeping RPA50 above \textbf{80\% at 0 dB SNR} across datasets, outperforming a matched-parameter CNN baseline and remaining competitive with substantially larger pitch-estimation models.}
 \resumeItem{Proposed \textbf{Counterpoint Informed Neural Networks (CINN)}, embedding Fux's species counterpoint rules as a differentiable, physics-informed penalty on a \textbf{MinGRU encoder-decoder} that generates a soprano accompaniment against a cantus firmus.}
@@ -275,7 +286,7 @@ M.Tech. (B.Tech. + M.Tech.) in Computer Science and Engineering}{GPA: 3.85 / 4.0
 \resumeItem{Designed and implemented the \textbf{complete spectral analysis pipeline on-device (preprocessing, ML classification, and analyte quantification)} to ensure real-time, autonomous decision-making without external computational or cloud resources.}
 \resumeItemListEnd
 
-% \newpage
+\newpage
 
 \resumeSubheading
 {Laser Materials Processing Division, RRCAT \href{https://drive.google.com/file/d/17LdNpJl5PiLeAiSnUvo3jRqvBoKuyRCR/view?usp=sharing}{\raisebox{-0.2\height}\faExternalLink}}{Dec 2021 -- Jan 2022}
@@ -288,7 +299,7 @@ M.Tech. (B.Tech. + M.Tech.) in Computer Science and Engineering}{GPA: 3.85 / 4.0
 \resumeItem{Conducted ML classification and performance evaluation (SVM, kNN, etc.) across diverse datasets, employing \textbf{Recursive Feature Elimination (RFE) for optimal feature selection} for robust classification with limited spectral data.}
 \resumeItemListEnd
 
-\newpage
+% \newpage
 
 \resumeSubheading
 {Graphics Visualization Computing Lab, IIITB \href{https://drive.google.com/file/d/1oNTaE8Omw0AsDx3I-SSY7yNkdDnR_xYY/view?usp=sharing}{\raisebox{-0.2\height}\faExternalLink}}{May 2021 -- Jul 2021}
@@ -368,7 +379,7 @@ M.Tech. (B.Tech. + M.Tech.) in Computer Science and Engineering}{GPA: 3.85 / 4.0
 \resumeItemListEnd
 
 % \vspace{-13pt}
-\newpage
+% \newpage
 \resumeProjectHeading
 {\textbf{2048 Playing Agent} (Personal Project) $|$ \emph{Python, PyTorch, Jupyter}}{Jun 2022}
 \resumeItemListStart
@@ -431,10 +442,19 @@ M.Tech. (B.Tech. + M.Tech.) in Computer Science and Engineering}{GPA: 3.85 / 4.0
 \vspace{-4pt}
 \resumeItem{\textbf{Venkat Suprabath Bitra}, Homayoon Beigi}
 \vspace{-4pt}
-\resumeItem{Submitted to IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2027) \href{https://arxiv.org/abs/2609.23340}{(Arxiv Preprint \raisebox{-0.2\height}\faExternalLink)}}
+\resumeItem{Submitted to IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2027) \href{https://arxiv.org/abs/2609.23340}{(Extended Version: Arxiv Preprint \raisebox{-0.2\height}\faExternalLink)}}
 
 \vspace{-12pt}
 
+\publicationHeading{\raggedright\textbf{Real-Time Pitch Estimation in Music Using Frequency Convolution Neural Network (FrCN) on Edge}}{Sep 2026}
+\vspace{-4pt}
+\resumeItem{\textbf{Venkat Suprabath Bitra}, Homayoon Beigi}
+\vspace{-4pt}
+\resumeItem{Electronics (MDPI), Volume 15, Issue 17, 3961, 2 September 2026, ISSN 2079-9292 \href{https://doi.org/10.3390/electronics15173961}{\raisebox{-0.2\height}\faExternalLink}}
+
+\vspace{-12pt}
+
+\newpage
 \publicationHeading{\textbf{Lightweight Self-Supervised Detection of Fundamental Frequency and Accurate Probability of Voicing in Monophonic Music}}{Mar 2026}
 \vspace{-4pt}
 \resumeItem{\textbf{Venkat Suprabath Bitra}, Homayoon Beigi}
@@ -608,6 +628,8 @@ Volume 1383, 15 January 2026, 344914, ISSN 0003-2670 \href{https://doi.org/10.10
  \vspace{-12pt}
 \section{Achievements}
 \resumeItemListStart
+    \resumeItem{Higgins Fellowship, Department of Electrical Engineering, Columbia University (2026) \href{https://www.ee.columbia.edu/student-awards-and-fellowships}{\raisebox{-0.2\height}\faExternalLink}}
+    \vspace{-5pt}
     \resumeItem{IAPR Best Student Paper Award at CVIP 2024 \href{https://cvip2024.iiitdm.ac.in/awards}{\raisebox{-0.2\height}\faExternalLink}}
     \vspace{-5pt}
     \resumeItem{Graduate Aptitude Test in Engineering (GATE) 2023; All India Rank: 271 GATE Score: 742 \href{https://drive.google.com/file/d/1tzVz76P2CQ7abaAhdvjZjokLpewjO8Wu/view?usp=sharing}{\raisebox{-0.2\height}\faExternalLink}}
