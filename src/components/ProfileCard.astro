@@ -7,7 +7,15 @@ import ThemeToggle from "./ThemeToggle.astro";
 ---
 
 <aside class="profile-card">
-  <Image src={photo} alt={profile.name} width={128} height={128} class="profile-photo" />
+  <Image
+    src={photo}
+    alt={profile.name}
+    width={128}
+    height={128}
+    densities={[1, 2, 3]}
+    quality={90}
+    class="profile-photo"
+  />
   <h1>{profile.name}</h1>
   <p class="tagline">{profile.tagline}</p>
   <p class="location">{profile.location}</p>
