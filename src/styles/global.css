@@ -137,7 +137,7 @@ button {
 }
 
 .main-content section {
-  scroll-margin-top: calc(var(--nav-height) + var(--space-4));
+  scroll-margin-top: calc(var(--nav-offset, var(--nav-height)) + var(--space-4));
 }
 
 .rest-sections {
@@ -298,6 +298,19 @@ details.entry[open] .entry-chevron {
   align-items: baseline;
   gap: var(--space-4);
   font-weight: 600;
+}
+
+/* Keep a title's external-link icon inline at the end of the title text
+   (svg is display:block globally, which otherwise puts it on its own line). */
+.flat-row-heading a {
+  display: inline-flex;
+  vertical-align: baseline;
+  margin-left: 0.3em;
+  color: var(--color-text-muted);
+}
+
+.flat-row-heading a:hover {
+  color: var(--color-accent);
 }
 
 .flat-row-sub {

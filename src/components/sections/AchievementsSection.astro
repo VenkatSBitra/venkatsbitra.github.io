@@ -1,16 +1,16 @@
 ---
-import { getCollection } from "astro:content";
 import SectionHeading from "../SectionHeading.astro";
 import Icon from "../Icon.astro";
-
-const entries = await getCollection("achievements");
+// Imported directly (not via getCollection, which orders entries by id) so the
+// list keeps the order written in achievements.json, as on the CV.
+import entries from "../../data/achievements.json";
 ---
 
 <section id="achievements">
   <SectionHeading title="Achievements" />
   <ul class="simple-list">
     {
-      entries.map(({ data }) => (
+      entries.map((data) => (
         <li>
           {data.title}
           {data.link && (

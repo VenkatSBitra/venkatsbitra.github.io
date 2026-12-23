@@ -48,6 +48,18 @@ const links = [
   .top-nav ul::-webkit-scrollbar {
     display: none;
   }
+  /* On the two-column (desktop) layout the tab bar is too narrow for all
+     tabs, so let it wrap onto extra rows instead of hiding the last tabs
+     behind an invisible horizontal scroll. Phones keep the scrolling row. */
+  @media (min-width: 861px) {
+    .top-nav ul {
+      flex-wrap: wrap;
+      height: auto;
+      min-height: var(--nav-height);
+      overflow-x: visible;
+      padding-block: var(--space-1);
+    }
+  }
   .top-nav a {
     display: inline-flex;
     align-items: center;
@@ -72,6 +84,16 @@ const links = [
 </style>
 
 <script>
+  // Publish the tab bar's real height (one or more rows) so section
+  // anchors land below the sticky bar instead of under it.
+  const nav = document.querySelector(".top-nav");
+  if (nav) {
+    const setNavOffset = () =>
+      document.documentElement.style.setProperty("--nav-offset", `${nav.offsetHeight}px`);
+    setNavOffset();
+    new ResizeObserver(setNavOffset).observe(nav);
+  }
+
   const links = document.querySelectorAll("[data-nav-link]");
   const sections = Array.from(links)
     .map((link) => {
