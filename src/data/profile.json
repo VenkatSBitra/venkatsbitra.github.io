@@ -8,7 +8,10 @@
   "github": "https://github.com/VenkatSBitra",
   "siteUrl": "https://venkatsbitra.github.io",
   "bio": [
-    "I'm a first-year PhD student in Electrical Engineering at Columbia University. My research centers on signal processing and machine learning, with a particular focus on speech and audio, i.e., building models that exploit the structure of audio and spectral signals rather than treating them as generic sequence data. As a Research Assistant, I developed a Frequency Convolution Network that used dilated convolutions over the log-frequency axis of a Variable-Q Transform frontend for real-time pitch and voicing estimation in just 17.8K parameters, reaching 98.8% RPA50 on MDB-stem-synth, 93.1% on PTDB-TUG, and 97.5% on MIR-1K, alongside spectral-domain augmentation strategies for noise and pitch invariance.",
+    "I'm a first-year PhD student in Electrical Engineering at Columbia University and a Higgins Fellow, advised by Professor Homayoon Beigi in the Nonlinear Control Lab. My research spans signal processing, machine learning, and control systems, with a focus on speech, music, and audio: models that analyze, recognize, and generate sound, often efficiently enough to run in real time on edge devices. Beyond audio, I work on ML-assisted simulations, embedded AI and on-device perception for autonomous systems, large language model interpretability, computer vision, and computational biology. I earned my MS in Computer Science from Columbia University and an integrated M.Tech. in Computer Science and Engineering from IIIT Bangalore."
+  ],
+  "overview": [
+    "My research centers on signal processing and machine learning, with a particular focus on speech and audio, i.e., building models that exploit the structure of audio and spectral signals rather than treating them as generic sequence data. As a Research Assistant, I developed a Frequency Convolution Network that used dilated convolutions over the log-frequency axis of a Variable-Q Transform frontend for real-time pitch and voicing estimation in just 17.8K parameters, reaching 98.8% RPA50 on MDB-stem-synth, 93.1% on PTDB-TUG, and 97.5% on MIR-1K, alongside spectral-domain augmentation strategies for noise and pitch invariance. The model was published in Electronics (2026), and follow-up work on compressing it and on training-noise augmentation is under review at ICASSP 2027.",
     "My Master's thesis (completed December 2025) explored how classical digital signal processing and modern deep learning can inform each other for audio synthesis. I built a Variational Autoencoder audio encoder paired with a Mamba-enhanced Differentiable DSP decoder for waveform-level music synthesis and timbre transfer, and designed a self-supervised, EM-based approach to fundamental frequency and voicing estimation that exploits the co-dependence between the two to avoid bad gradient updates on unvoiced frames. The resulting CQT-based pitch/voicing model runs in about 9K parameters, and the full synthesis pipeline is end-to-end trainable from any reference monophonic audio, with no dependence on external F0 or loudness estimators.",
     "This interest in extracting structure from signals predates my time at Columbia — as a research intern at RRCAT, I applied object detection and lightweight CNNs to Raman spectra for pesticide and material identification, including field-deployable TinyML deployments on microcontroller hardware. Alongside this signal processing focus, I've also worked in computer vision (moving-object segmentation for SLAM, GAN-based 3D face editing) and computational biology (multi-omics disease-gene network construction), which continue to inform how I think about representation learning more broadly."
   ],
@@ -16,6 +19,7 @@
     "Signal Processing",
     "Audio & Music ML",
     "Generative Models",
+    "ML-Assisted Simulation",
     "Embedded ML / TinyML",
     "Mechanistic Interpretability",
     "Computer Vision",

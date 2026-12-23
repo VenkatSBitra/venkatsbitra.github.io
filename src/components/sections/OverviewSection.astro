@@ -1,0 +1,17 @@
+---
+import SectionHeading from "../SectionHeading.astro";
+import profile from "../../data/profile.json";
+---
+
+<section id="overview">
+  <SectionHeading title="Overview" />
+  {
+    profile.overview && (
+      <div class="about-bio">
+        {profile.overview.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </div>
+    )
+  }
+</section>
