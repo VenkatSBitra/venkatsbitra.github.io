@@ -1,13 +1,28 @@
 [
   {
+    "id": "nlc-phd",
+    "organization": "Non Linear Control (NLC) Lab, Columbia University",
+    "role": "PhD Researcher",
+    "location": "New York, NY",
+    "startDate": "2026-09-01",
+    "endDate": null,
+    "bullets": [
+      "Applied low-rank factorization to the FrCN's frequency convolutions, cutting parameters by 35.9% (17,787 to 11,397) with no accuracy loss in-domain or on two unseen corpora.",
+      "Showed that training-noise range outweighs architecture by about two orders of magnitude: lowering the training noise floor from +6.02 dB to -20 dB raised RPA50 at -20 dB SNR from 2.44% to 22.41%, at a cost of 0.35 points on clean audio.",
+      "Found that the TDNN-F semi-orthogonal constraint is redundant with bottleneck normalization.",
+      "Wrote an 83 kB C inference kernel using only libc/libm, bit-matched to PyTorch on 271,893 frames; it is faster than OpenBLAS on all four tested CPUs, 3.8x faster than ONNX Runtime and 13x faster than PyTorch.",
+      "Developing efficient speaker-diarization architectures and using pretrained ASR (unpublished)."
+    ]
+  },
+  {
     "id": "columbia-ra",
-    "organization": "Columbia University",
+    "organization": "Non Linear Control (NLC) Lab, Columbia University",
     "role": "Research Assistant",
     "location": "New York, NY",
     "startDate": "2026-01-01",
     "endDate": "2026-08-01",
     "bullets": [
-      "Designed a Frequency Convolution Network (FCN) using dilated 1D convolutions along the log-frequency axis of a Variable-Q Transform (VQT) frontend, achieving a large harmonic receptive field with only 17.8K parameters for real-time monophonic pitch and voicing estimation.",
+      "Designed a Frequency Convolution Network (FrCN) using dilated 1D convolutions along the log-frequency axis of a Variable-Q Transform (VQT) frontend, achieving a large harmonic receptive field with only 17.8K parameters for real-time monophonic pitch and voicing estimation.",
       "Developed spectral-domain noise and frequency-scaling augmentation strategies to induce noise invariance and pitch equivariance, evaluated on MDB-stem-synth, PTDB-TUG, and MIR-1K with CHiME-Home as a noise source.",
       "Achieved 98.8% RPA50 on MDB-stem-synth, 93.1% on PTDB-TUG, and 97.5% on MIR-1K in clean conditions while keeping RPA50 above 80% at 0 dB SNR across datasets, outperforming a matched-parameter CNN baseline and remaining competitive with substantially larger pitch-estimation models.",
       "Proposed Counterpoint Informed Neural Networks (CINN), embedding Fux's species counterpoint rules as a differentiable, physics-informed penalty on a MinGRU encoder-decoder that generates a soprano accompaniment against a cantus firmus.",
@@ -17,7 +32,7 @@
   },
   {
     "id": "columbia-thesis",
-    "organization": "Columbia University",
+    "organization": "Non Linear Control (NLC) Lab, Columbia University",
     "role": "Master's Thesis Project",
     "location": "New York, NY",
     "startDate": "2025-01-01",

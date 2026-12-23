@@ -1,5 +1,29 @@
 [
   {
+    "id": "lowrank-frcn-icassp",
+    "title": "Low-Rank Frequency Convolution and Noise-Range Augmentation for Real-Time Pitch Estimation on Edge Devices",
+    "authors": [
+      { "name": "Venkat Suprabath Bitra", "isSelf": true },
+      { "name": "Homayoon Beigi" }
+    ],
+    "venue": "Submitted to IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2027); extended version on arXiv",
+    "date": "2026-09-19",
+    "link": "https://arxiv.org/abs/2609.23340",
+    "status": "submitted"
+  },
+  {
+    "id": "frcn-electronics",
+    "title": "Real-Time Pitch Estimation in Music Using Frequency Convolution Neural Network (FrCN) on Edge",
+    "authors": [
+      { "name": "Venkat Suprabath Bitra", "isSelf": true },
+      { "name": "Homayoon Beigi" }
+    ],
+    "venue": "Electronics (MDPI), Volume 15, Issue 17, 3961, 2 September 2026, ISSN 2079-9292",
+    "date": "2026-09-02",
+    "link": "https://doi.org/10.3390/electronics15173961",
+    "status": "published"
+  },
+  {
     "id": "fund-freq-voicing-icpram",
     "title": "Lightweight Self-Supervised Detection of Fundamental Frequency and Accurate Probability of Voicing in Monophonic Music",
     "authors": [
@@ -22,7 +46,7 @@
     "authorsNote": "et al. (full author list in paper)",
     "venue": "Submitted to Bioinformatics",
     "date": "2026-01-01",
-    "link": "https://www.arxiv.org/abs/2601.11768",
+    "link": "https://arxiv.org/abs/2601.07979",
     "status": "submitted"
   },
   {
